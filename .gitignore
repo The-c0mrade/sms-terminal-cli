@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local secrets and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local editor settings
+.vscode/
+.idea/
